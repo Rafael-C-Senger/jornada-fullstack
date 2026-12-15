@@ -1,0 +1,7 @@
+.got
+.gihub
+node-modules
+dist
+evidencias
+.env
+.env.*
